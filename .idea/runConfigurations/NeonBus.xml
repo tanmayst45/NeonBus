@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="NeonBus" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.busbook.Main" />
+    <module name="NeonBus" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <envs>
+      <env name="DB_USER" value="root" />
+      <env name="DB_PASS" value="your_password" />
+    </envs>
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>
